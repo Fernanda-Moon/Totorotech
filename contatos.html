@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato - TotoroTech</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header>
+    <h1>TotoroTech</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="quemSomos.html">Quem Somos</a></li>
+        <li><a href="portfolio.html">Portfólio</a></li>
+        <li><a href="equipe.html">Equipe</a></li>
+        <li><a href="contatos.html" class="ativo">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+      <div style="text-align: center;">
+        <img class="image" src="img/rainy_totoro.png" alt="Totoro na chuva">
+      </div>
+
+    <section>
+      <h2 style="color: #0A400C;">Entre em Contato</h2>
+      <form>
+        <label>Nome:</label>
+        <input type="text" required>
+        <label>Email:</label>
+        <input type="email" required>
+        <label>Comentário:</label>
+        <textarea rows="4"></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <div id="feedback-modal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <img src="img/contatoTotoro.png" alt="Totoro feliz" class="feedback-image">
+        <h3>Sua mensagem foi enviada!</h3>
+        <p>Obrigado por nos contatar</p>
+        <button id="modal-ok" class="botao">OK</button>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-info">
+        <h3>TotoroTech</h3>
+        <p>Inovando seu mundo digital</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="quemSomos.html">Quem Somos</a>
+        <a href="portfolio.html">Portfólio</a>
+        <a href="equipe.html">Equipe</a>
+        <a href="contatos.html">Contato</a>
+      </div>
+    </div>
+    <p class="footer-copy">© 2025 TotoroTech. Todos os direitos reservados.</p>
+  </footer>
+  
+  <script src="js/script.js"></script>
+</body>
+</html>
